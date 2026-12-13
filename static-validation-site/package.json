@@ -15,8 +15,8 @@
   },
   "devDependencies": {
     "@codemirror/lang-json": "^6.0.1",
-    "@sveltejs/adapter-static": "^2.0.1",
-    "@sveltejs/kit": "^1.12.0",
+    "@sveltejs/adapter-static": "^4.0.1",
+    "@sveltejs/kit": "^3.5.2",
     "@typescript-eslint/eslint-plugin": "^5.56.0",
     "@typescript-eslint/parser": "^5.56.0",
     "ajv": "^8.12.0",
@@ -30,6 +30,6 @@
     "svelte-check": "^3.1.4",
     "tslib": "^2.5.0",
     "typescript": "^5.0.2",
-    "vite": "^4.2.1"
+    "vite": "^8.4.2"
   }
 }
